@@ -3,23 +3,28 @@ name: CD for GitHub Pages
 on: push
 
 jobs:
-  # Prepare index page
-  prepare-index:
+  # Generate index page
+  build-index:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: src
 
     steps:
     - name: Source checkout
       uses: actions/checkout@v4
-    - name: Rename file to index.html
-      run: mv pages_index.html index.html
+    - name: Build index page
+      uses: actions/jekyll-build-pages@v1
+      with:
+        source: .
+        destination: _site
+    - name: Set pages_index as index.html
+      run: |
+        cd _site
+        mv index.html readme.html
+        mv pages_index.html index.html
     - name: Output page as an artifact
       uses: actions/upload-artifact@v4
       with:
         name: index
-        path: src/index.html
+        path: _site
         retention-days: 1
 
 
@@ -78,7 +83,7 @@ jobs:
   # GitHub Pages artifact make
   make-pages-artifact:
     runs-on: ubuntu-latest
-    needs: [prepare-index, build-modules-doc, build-coverage-report]
+    needs: [build-index, build-modules-doc, build-coverage-report]
 
     steps:
     - name: Place index
