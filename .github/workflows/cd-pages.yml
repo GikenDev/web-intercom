@@ -17,6 +17,7 @@ jobs:
         destination: _site
     - name: Set pages_index as index.html
       run: |
+        sudo chmod 775 _site
         cd _site
         mv index.html readme.html
         mv pages_index.html index.html
