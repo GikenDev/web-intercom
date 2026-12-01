@@ -19,8 +19,13 @@ jobs:
       run: |
         sudo chmod 777 _site
         cd _site
-        mv index.html readme.html
-        mv pages_index.html index.html
+        mv index.html tmp.html
+        sed -e 's/pages_index\.html//g' pages_index.html > index.html
+    - name: Set README as usage.html
+      run: |
+        cd _site
+        sed -e 's/web-intercom\/"/web-intercom\/usage.html"/g' tmp.html > usage.html
+        rm tmp.html
     - name: Output page as an artifact
       uses: actions/upload-artifact@v4
       with:
