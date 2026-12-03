@@ -2,4 +2,4 @@ title: Web Intercom Documentation Index
 description: Inter-communication system on browser via LAN. Powered by Deno.
 show_downloads: true
 google_analytics:
-theme: jekyll-theme-time-machine
+theme: jekyll-theme-minimal
