@@ -8,6 +8,10 @@ ATEM tally light system extended version of [aKuad/web-intercom](https://github.
 
 ![Top image](./assets/top-image.webp)
 
+## NOTE: This project is no longer maintained
+
+Rework of this project is here: [aKuad/instant-intercom](https://github.com/aKuad/instant-intercom)
+
 ## Features
 
 - Multi users talking
