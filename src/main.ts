@@ -7,7 +7,7 @@
 import { serveDir } from "jsr:@std/http@1";
 import { parseArgs } from "jsr:@std/cli@^1.0.6/parse-args";
 
-import { Atem } from "npm:atem-connection";
+import { Atem } from "npm:atem-connection@3";
 
 import { main_audio } from "./modules/main_audio.ts";
 import { main_mixer } from "./modules/main_mixer.ts";

@@ -9,7 +9,7 @@
  */
 
 import { assertEquals } from "jsr:@std/assert@1";
-import { AtemStateUtil } from "npm:atem-connection";
+import { AtemStateUtil } from "npm:atem-connection@3";
 
 import { atem_tally_extract } from "../../modules/atem_tally_extract.ts";
 

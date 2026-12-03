@@ -4,7 +4,7 @@
  * @author aKuad
  */
 
-import { AtemState } from "npm:atem-connection";
+import { AtemState } from "npm:atem-connection@3";
 
 
 /**
