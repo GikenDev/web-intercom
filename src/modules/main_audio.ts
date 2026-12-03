@@ -4,7 +4,7 @@
  * @author aKuad
  */
 
-import { Atem, AtemState } from "npm:atem-connection";
+import { Atem, AtemState } from "npm:atem-connection@3";
 
 import { AudioMixer } from "./AudioMixer.ts";
 import { is_audio_packet, packet_audio_encode, packet_audio_decode } from "../static/packet_conv/audio.js";
